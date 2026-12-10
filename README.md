@@ -45,9 +45,7 @@ Example:
   var rdntag = rdntag || {};
   rdntag.cmd = rdntag.cmd || [];
   rdntag.cmd.push(function () {
-    rdntag.defineAd(274, 'rdn-adspot-274-58440529');
-    rdntag.display('rdn-adspot-274-58440529');
-  });
+    rdntag.defineAd(274, 'rdn-adspot-274-58440529'); rdntag.display('rdn-adspot-274-58440529'); });
 </script>
 ```
 
@@ -545,3 +543,9 @@ You can customize some appearances and behaviors with object as the secound argu
   });
 </script>
 ```
+
+## Other use cases
+- [Deliver banner ads in AMP](docs/amp.md)
+- [Interstial ad](docs/interstitialAds.mc)
+- [Measure viewability](docs/rdnviews.md)
+- [Tracking events beyound rakuten domain](docs/trackingsupport.md)
