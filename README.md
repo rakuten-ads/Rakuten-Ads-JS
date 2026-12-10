@@ -546,6 +546,6 @@ You can customize some appearances and behaviors with object as the secound argu
 
 ## Other use cases
 - [Deliver banner ads in AMP](docs/amp.md)
-- [Interstial ad](docs/interstitialAds.mc)
+- [Interstial ad](docs/interstitialAds.md)
 - [Measure viewability](docs/rdnviews.md)
 - [Tracking events beyound rakuten domain](docs/trackingsupport.md)
